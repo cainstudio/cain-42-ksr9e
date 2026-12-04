@@ -1,0 +1,120 @@
+{
+ "schema": "cain42.ksr9e.sync.v1",
+ "generated_at": "2026-12-01T21:45:53Z",
+ "checks": [
+  {
+   "surface": "cainstudio",
+   "file": "ksr9e.html",
+   "status": 200,
+   "bytes": 40676,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "file": "ksr9e-snapshot.json",
+   "status": 200,
+   "bytes": 2145,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "file": "ksr9d.html",
+   "status": 200,
+   "bytes": 44117,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "file": "ksr8.html",
+   "status": 200,
+   "bytes": 51665,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr9e.html",
+   "status": 200,
+   "bytes": 36023,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr9e-snapshot.json",
+   "status": 200,
+   "bytes": 2145,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr9d.html",
+   "status": 200,
+   "bytes": 39464,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "file": "ksr8.html",
+   "status": 200,
+   "bytes": 47012,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr9e.html",
+   "status": 200,
+   "bytes": 27699,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr9e-snapshot.json",
+   "status": 200,
+   "bytes": 2145,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr9d.html",
+   "status": 200,
+   "bytes": 30409,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "file": "ksr8.html",
+   "status": 200,
+   "bytes": 37957,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr9e.html",
+   "status": 200,
+   "bytes": 3779,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr9e-snapshot.json",
+   "status": 200,
+   "bytes": 2145,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr9d.html",
+   "status": 200,
+   "bytes": 4213,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "file": "ksr8.html",
+   "status": 200,
+   "bytes": 12152,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "audit_mirror": "UNREACHABLE_DNS"
+}
